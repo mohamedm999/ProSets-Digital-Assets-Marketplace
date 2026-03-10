@@ -1,0 +1,98 @@
+2026-01-26T13:27:23.153561Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-01-26T13:27:23.154819Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:27:23.243170Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon"), AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie")}
+2026-01-26T13:27:23.243260Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:27:23.355765Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie")}
+2026-01-26T13:27:23.355877Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:27:23.446560Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-01-26T13:27:23.446589Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:27:23.574560Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
+2026-01-26T13:27:24.248494Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\cac85fb77db3ab0c-turbo.log.2026-01-26")}
+2026-01-26T13:27:24.248521Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:27:26.844721Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types"), AnchoredSystemPathBuf("packages\\types\\tsup.config.bundled_mbiqr6t005.mjs"), AnchoredSystemPathBuf("packages\\ui"), AnchoredSystemPathBuf("packages\\ui\\tsup.config.bundled_13x1g4l6347.mjs")}
+2026-01-26T13:27:26.844748Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }, WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:27:27.342777Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types"), AnchoredSystemPathBuf("packages\\types\\dist"), AnchoredSystemPathBuf("packages\\ui"), AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:27:27.342838Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }, WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:27:27.818828Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:27.818860Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:27.819008Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:27:27.819017Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:27:27.819042Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:31.752184Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types\\dist")}
+2026-01-26T13:27:31.752599Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:27:31.818444Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:31.953384Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\next-env.d.ts"), AnchoredSystemPathBuf("apps\\web")}
+2026-01-26T13:27:31.953418Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:37.146520Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next"), AnchoredSystemPathBuf("apps\\web")}
+2026-01-26T13:27:37.146559Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:37.255035Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:37.949443Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:37.949469Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:38.360649Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:38.360934Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:38.360942Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:38.360990Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:40.543837Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:40.543860Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:40.592516Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:49.255311Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\next.config.js")}
+2026-01-26T13:27:49.255337Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:56.145348Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:56.145399Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:56.260780Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:56.959601Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:56.959621Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:57.377634Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:27:57.379399Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:27:57.379426Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:27:57.379502Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:28:00.353542Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\tsup.config.ts")}
+2026-01-26T13:28:00.353569Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:28:11.449507Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\src\\index.ts")}
+2026-01-26T13:28:11.449538Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:28:11.911825Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:28:11.911852Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:28:11.911882Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:28:13.344935Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:28:13.345067Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:28:13.570367Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:29:20.851667Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web"), AnchoredSystemPathBuf("apps\\web\\.env")}
+2026-01-26T13:29:20.851687Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:29:32.151677Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\api\\.env"), AnchoredSystemPathBuf("apps\\api")}
+2026-01-26T13:29:32.151705Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/api"), path: AnchoredSystemPathBuf("apps\\api") }}))
+2026-01-26T13:30:00.556606Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2026-01-26T13:30:00.556633Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:30:00.853534Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-01-26T13:30:00.853560Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-01-26T13:30:03.759499Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types"), AnchoredSystemPathBuf("packages\\types\\tsup.config.bundled_52s193m7zr3.mjs")}
+2026-01-26T13:30:03.759529Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:30:04.259627Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:04.259961Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\tsup.config.bundled_ggvd4xk7yfv.mjs"), AnchoredSystemPathBuf("packages\\types\\dist"), AnchoredSystemPathBuf("packages\\ui")}
+2026-01-26T13:30:04.259999Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }, WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:30:04.260084Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:04.552711Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:04.552889Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:30:04.552899Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:30:04.552927Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:04.644185Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types\\dist")}
+2026-01-26T13:30:04.644213Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:30:04.798658Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:06.964080Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types\\dist")}
+2026-01-26T13:30:06.964111Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:30:07.372585Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:07.758896Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:30:07.758920Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }}))
+2026-01-26T13:30:07.950013Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:07.950232Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\types\\dist"), AnchoredSystemPathBuf("packages\\ui\\dist")}
+2026-01-26T13:30:07.950245Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/ui"), path: AnchoredSystemPathBuf("packages\\ui") }, WorkspacePackage { name: Other("@prosets/types"), path: AnchoredSystemPathBuf("packages\\types") }}))
+2026-01-26T13:30:07.950281Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:08.016131Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:13.047605Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:30:13.047630Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:30:13.413762Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:14.655917Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:30:14.655947Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:30:15.481476Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-01-26T13:30:15.482588Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("apps\\web\\.next")}
+2026-01-26T13:30:15.482614Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@prosets/web"), path: AnchoredSystemPathBuf("apps\\web") }}))
+2026-01-26T13:30:15.482698Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun

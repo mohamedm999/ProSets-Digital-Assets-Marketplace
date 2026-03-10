@@ -1,0 +1,180 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User model - represents all users (buyers, sellers, admins)
+model User {
+  id                 String       @id @default(cuid())
+  email              String       @unique
+  password           String?      // Null for OAuth users
+  name               String
+  avatar             String?
+  role               UserRole     @default(USER)
+  authProvider       AuthProvider @default(EMAIL)
+  emailVerified      Boolean      @default(false)
+  lastLoginAt        DateTime?
+  failedLoginAttempts Int         @default(0)
+  accountLockedUntil DateTime?    // Temporary account lock
+  createdAt          DateTime     @default(now())
+  updatedAt          DateTime     @updatedAt
+
+  // Relations
+  profile       UserProfile?
+  assets        Asset[]
+  purchases     Purchase[]
+  refreshTokens RefreshToken[]
+
+  @@index([email])
+  @@index([authProvider])
+  @@map("users")
+}
+
+enum AuthProvider {
+  EMAIL
+  GOOGLE
+  GITHUB
+  AUTH0
+}
+
+enum UserRole {
+  USER
+  CREATOR
+  ADMIN
+}
+
+// UserProfile - extended user information for creators
+model UserProfile {
+  id                String   @id @default(cuid())
+  userId            String   @unique
+  bio               String?
+  website           String?
+  twitter           String?
+  instagram         String?
+  isVerifiedCreator Boolean  @default(false)
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("user_profiles")
+}
+
+// RefreshToken - stores refresh tokens for token rotation
+model RefreshToken {
+  id           String   @id @default(cuid())
+  token        String   @unique      // Hashed token (bcrypt)
+  tokenFamily  String                // Track token lineage for reuse detection
+  userId       String
+  expiresAt    DateTime
+  isRevoked    Boolean  @default(false)
+  replacedBy   String?               // Token that replaced this one
+  userAgent    String?               // Browser/device info
+  ipAddress    String?               // IP address for security
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  // Relations
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([token])
+  @@index([tokenFamily])
+  @@index([expiresAt])
+  @@map("refresh_tokens")
+}
+
+// Asset model - represents digital assets for sale
+model Asset {
+  id            String        @id @default(cuid())
+  title         String
+  description   String
+  price         Float
+  currency      Currency      @default(USD)
+  category      AssetCategory
+  tags          String[]
+  thumbnailUrl  String?
+  fileUrls      String[] // Presigned URLs for the actual files
+  creatorId     String
+  status        AssetStatus   @default(DRAFT)
+  downloadCount Int           @default(0)
+  likesCount    Int           @default(0)
+  isFeatured    Boolean       @default(false)
+  createdAt     DateTime      @default(now())
+  updatedAt     DateTime      @updatedAt
+
+  // Relations
+  creator   User      @relation(fields: [creatorId], references: [id])
+  purchases Purchase[]
+
+  @@index([creatorId])
+  @@index([status])
+  @@index([category])
+  @@index([createdAt])
+  @@index([isFeatured])
+  @@map("assets")
+}
+
+enum AssetStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+}
+
+enum AssetCategory {
+  GRAPHICS
+  TEMPLATES
+  FONTS
+  PHOTOS
+  VIDEOS
+  AUDIO
+  PLUGINS
+  OTHER
+}
+
+enum Currency {
+  USD
+  EUR
+}
+
+// Purchase model - represents completed transactions
+model Purchase {
+  id                    String          @id @default(cuid())
+  userId                String
+  assetId               String
+  price                 Float
+  currency              Currency        @default(USD)
+  stripePaymentIntentId String          @unique
+  status                PurchaseStatus  @default(PENDING)
+  downloadUrl           String?         // Presigned URL for download
+  downloadCount         Int             @default(0)
+  downloadExpiry        DateTime?       // When download link expires
+  createdAt             DateTime        @default(now())
+  updatedAt             DateTime        @updatedAt
+
+  // Relations
+  user  User  @relation(fields: [userId], references: [id])
+  asset Asset @relation(fields: [assetId], references: [id])
+
+  @@index([userId])
+  @@index([assetId])
+  @@index([status])
+  @@index([createdAt])
+  @@unique([userId, assetId]) // A user can only purchase an asset once
+  @@map("purchases")
+}
+
+enum PurchaseStatus {
+  PENDING
+  COMPLETED
+  FAILED
+  REFUNDED
+}

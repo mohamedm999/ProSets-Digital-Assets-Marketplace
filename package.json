@@ -1,0 +1,22 @@
+{
+  "name": "prosets-digital-assets-marketplace",
+  "version": "1.0.0",
+  "description": "Production-grade digital assets marketplace",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "test": "turbo test",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,js,jsx,json,md}\""
+  },
+  "devDependencies": {
+    "turbo": "^1.10.16",
+    "prettier": "^3.0.3"
+  },
+  "packageManager": "npm@9.8.1"
+}
